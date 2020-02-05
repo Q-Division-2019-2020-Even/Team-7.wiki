@@ -17,3 +17,39 @@
  |Total|
 
 The best concept selected is=design idea 
+
+### Justification:
+ |Design idea No.|Objective|Score given|Justification|
+ |-|-|-|-|
+ |1|Safety|
+ |1|ease of Use|
+ |1|Portability|
+ |1|Use of standard parts|
+ |1|Cost|
+
+### Justification:
+ |Design idea No.|Objective|Score given|Justification|
+ |-|-|-|-|
+ |2|Safety|
+ |2|ease of Use|
+ |2|Portability|
+ |2|Use of standard parts|
+ |2|Cost|
+
+### Justification:
+ |Design idea No.|Objective|Score given|Justification|
+ |-|-|-|-|
+ |3|Safety|
+ |3|ease of Use|
+ |3|Portability|
+ |3|Use of standard parts|
+ |3|Cost|
+
+### Justification:
+ |Design idea No.|Objective|Score given|Justification|
+ |-|-|-|-|
+ |4|Safety|
+ |4|ease of Use|
+ |4|Portability|
+ |4|Use of standard parts|
+ |4|Cost|
