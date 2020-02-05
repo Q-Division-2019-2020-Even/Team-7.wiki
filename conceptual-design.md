@@ -13,11 +13,10 @@
  |-|-|-|-|-|-|
  |Safety|7|datum|
  | User freindly|4|datum|
- |Portability|3|datum|
  |Use of standard parts|5|datum|
  |Cost|6|datum|
  |+Score|
  |-Score|
  |Total|
 
-The best concept selected is=design idea 2
+The best concept selected is=design idea 
