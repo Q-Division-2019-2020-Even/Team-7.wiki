@@ -11,49 +11,14 @@
 
  |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
  |-|-|-|-|-|-|
- |Safety|7|datum|
- | User freindly|4|datum|
- |Portability|3|datum|
- |Use of standard parts|5|datum|
- |Cost|6|datum|
- |+Score|
- |-Score|
- |Total|
+ |Safety|7|datum|+|-|--|
+ | User freindly|4|datum|++|+|-|
+ |Portability|3|datum|+|--|+|
+ |Use of standard parts|5|datum|+|+|-|
+ |Cost|6|datum|-|+|0|
+ |+Score|-|0|23|18|3|
+ |-Score|-|0|6|13|23|
+ |Total|-|0|17|5|-20|
 
-The best concept selected is=design idea 
+The best concept selected is=design idea 2
 
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |1|Safety|
- |1|ease of Use|
- |1|Portability|
- |1|Use of standard parts|
- |1|Cost|
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |2|Safety|
- |2|ease of Use|
- |2|Portability|
- |2|Use of standard parts|
- |2|Cost|
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |3|Safety|
- |3|ease of Use|
- |3|Portability|
- |3|Use of standard parts|
- |3|Cost|
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |4|Safety|
- |4|ease of Use|
- |4|Portability|
- |4|Use of standard parts|
- |4|Cost|
