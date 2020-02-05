@@ -3,7 +3,7 @@
 # Design 2
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/WhatsApp%20Image%202020-02-05%20at%206.03.58%20AM%20(2).jpeg)
 # Design 3
-![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/photo_2020-02-05_08-16-01.jpg)
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/u%20(2).jpeg)
 # Design 4
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/photo_2020-02-05_08-16-29.jpg)
 
