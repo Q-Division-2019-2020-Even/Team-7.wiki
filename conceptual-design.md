@@ -5,7 +5,7 @@
 # Design 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/u%20(2).jpeg)
 # Design 4
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/WhatsApp%20Image%202020-02-05%20at%209.44.13%20AM%20(3).jpeg)
 
 ##      PUGH CHART
 
@@ -20,40 +20,4 @@
  |-Score|
  |Total|
 
-The best concept selected is=design idea 
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |1|Safety|
- |1|ease of Use|
- |1|Portability|
- |1|Use of standard parts|
- |1|Cost|
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |2|Safety|
- |2|ease of Use|
- |2|Portability|
- |2|Use of standard parts|
- |2|Cost|
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |3|Safety|
- |3|ease of Use|
- |3|Portability|
- |3|Use of standard parts|
- |3|Cost|
-
-### Justification:
- |Design idea No.|Objective|Score given|Justification|
- |-|-|-|-|
- |4|Safety|
- |4|ease of Use|
- |4|Portability|
- |4|Use of standard parts|
- |4|Cost|
+The best concept selected is=design idea 2
