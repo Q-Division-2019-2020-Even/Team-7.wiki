@@ -5,16 +5,17 @@
 # Design 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/photo_2020-02-05_08-16-01.jpg)
 # Design 4
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/photo_2020-02-05_08-16-29.jpg)
 
 ##      PUGH CHART
 
  |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
  |-|-|-|-|-|-|
- |Safety|
- |Ease of Use|
- |Portability|
- |Use of standard parts|
- |Cost|
+ |Safety|7|datum|
+ | User freindly|4|datum|
+ |Portability|3|datum|
+ |Use of standard parts|5|datum|
+ |Cost|6|datum|
  |+Score|
  |-Score|
  |Total|
