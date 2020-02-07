@@ -3,7 +3,7 @@
 # Design 2
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/design-2.jpeg)
 # Design 3
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/Design-3.jpeg)
 # Design 4
 
 
