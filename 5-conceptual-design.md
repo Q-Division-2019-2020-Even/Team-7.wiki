@@ -1,7 +1,7 @@
 # Design 1
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/IMG-20200204-WA0017.jpg)
 # Design 2
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/design-2.jpeg)
 # Design 3
 
 # Design 4
