@@ -5,7 +5,7 @@
 # Design 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/Design-3.jpeg)
 # Design 4
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/design-4.jpeg)
 
 ##      PUGH CHART
 
