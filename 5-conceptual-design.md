@@ -15,9 +15,8 @@
  | User freindly|4|datum|-|+|+|
  |Use of standard parts|5|datum|-|-|+|
  |Cost|6|datum|+|--|+|
+ |+Score|||13|4|29|
+ |-Score|||9|24|0|
+ |Total|||4|-20|29|
 
- |+Score|
- |-Score|
- |Total|
-
-The best concept selected is=design idea 
+The best concept selected is=design idea 4
