@@ -15,6 +15,7 @@
  | User freindly|4|datum|-|+|+|
  |Use of standard parts|5|datum|-|-|+|
  |Cost|6|datum|+|--|+|
+
  |+Score|
  |-Score|
  |Total|
