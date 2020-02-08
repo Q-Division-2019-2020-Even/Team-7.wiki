@@ -12,9 +12,9 @@
  |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
  |-|-|-|-|-|-|
  |Safety|7|datum|+|-|++|
- | User freindly|4|datum|-|+|
- |Use of standard parts|5|datum|
- |Cost|6|datum|
+ | User freindly|4|datum|-|+|+|
+ |Use of standard parts|5|datum|-|-|+|
+ |Cost|6|datum|+|--|+|
  |+Score|
  |-Score|
  |Total|
