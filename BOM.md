@@ -10,3 +10,6 @@
 |7|stand|Acrylic sheet|60mm*90mm|2|cutting and drilling|
 |8|Connecting wires||male to male,male to female|||
 |9|DC motor||60 rpm|4||
+
+## Circuit diagram
+![](https://github.com/Q-Division-2019-2020-Even/Team-7/blob/master/Screenshot%20(15).png)
